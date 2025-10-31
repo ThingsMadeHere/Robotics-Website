@@ -1,93 +1,240 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - MCHS Robotics</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - MCHS Robotics</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 1rem 2rem;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a.active {
+      border-bottom: 2px solid #ffcc00;
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      text-align: center;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .team-member {
+      text-align: center;
+      background: white;
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .team-member:hover {
+      transform: translateY(-5px);
+    }
+
+    .team-member img {
+      width: 100%;
+      max-width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .team-member h3 {
+      margin: 0.5rem 0 0.2rem;
+    }
+    .role {
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
 </head>
+
 <body>
-    <header>
-        <nav>
-            <div class="logo">MCHS Robotics</div>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About Us</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header>
+    <nav>
+      <div class="logo">MCHS Robotics</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <section class="about-section">
-            <h1>About Our Club</h1>
-            <div class="about-content">
-                <div class="about-text">
-                    <h2>Our Mission</h2>
-                    <p>We are a passionate group of individuals that build robots for the FIRST Robotics Competition.</p>
-                    
-                    <h2>What We Do</h2>
-                    <p>We design and build robots that can do a variety of tasks in the FIRST robotics competition.</p>
-                    <ul>
-                        <li>Design and build robots</li>
-                        <li>Participate in competitions</li>
-                        <li>Learn and have fun</li>
-                    <p>As FIRST says, "We use robots to build engineers"</p>
-                    </ul>
+  <main>
+    <section class="about-section">
+      <h1>About Our Club</h1>
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Our Mission</h2>
+          <p>
+            We are a passionate group of individuals that build robots for the FIRST Robotics Competition.
+          </p>
 
-                    <h2>Meet the Team</h2>
-                    <div class="team-grid">
-                        <div class="team-member">
-                            <div class="member-photo">
-                                <img src="AJ.jpg" alt="AJ">
-                            </div>
-                            <h3>Aj</h3>
-                            <p class="role">President</p>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-photo">
-                                <img src="Chase.jpg" alt="Chase">
-                            </div>
-                            <h3>Chase</h3>
-                            <p class="role">Treasurer/Secretary</p>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-photo">
-                                <img src="Carter.jpg" alt="Carter">
-                            </div>
-                            <h3>Carter</h3>
-                            <p class="role">Programming Lead</p>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-photo">
-                                <img src="Jimmy.jpg" alt="Jimmy">
-                            </div>
-                            <h3>Jimmy</h3>
-                            <p class="role">Electrical Engineering Lead</p>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-photo">
-                                <img src="YenKai.jpg" alt="Yen Kai">
-                            </div>
-                            <h3>Yen Kai</h3>
-                            <p class="role">Vice President</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+          <h2>What We Do</h2>
+          <p>
+            We design and build robots that can do a variety of tasks in the FIRST Robotics Competition.
+          </p>
+          <ul>
+            <li>Design and build robots</li>
+            <li>Participate in competitions</li>
+            <li>Learn and have fun</li>
+          </ul>
+          <p>As FIRST says, "We use robots to build engineers."</p>
 
-        <section class="contact-section">
-            <h2>Get In Touch</h2>
-            <p>Have questions or want to join us? Reach out!</p>
-            <div class="contact-info">
-                <p><i class="fas fa-envelope"></i> <a href="We don't have an email :(">ajstockert.707@gmail.com</a></p>
-            </div>
-        </section>
-    </main>
+          <h2>Meet the Team</h2>
+          <div class="team-grid" id="team-grid">
+            <!-- Team members will load here dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <footer>
-        <p>&copy; 2025 MCHS Robotics. All rights reserved.</p>
-    </footer>
+    <section class="contact-section">
+      <h2>Get In Touch</h2>
+      <p>Have questions or want to join us? Reach out!</p>
+      <div class="contact-info">
+        <p>
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:frc.robotics.5728@gmail.com">frc.robotics.5728@gmail.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 MCHS Robotics. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function handleImageError(imgElement) {
+      if (!imgElement) return;
+      imgElement.onerror = null;
+      imgElement.src = 'https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png';
+      imgElement.alt = 'Image not available';
+    }
+  
+    document.addEventListener('DOMContentLoaded', function() {
+      const TEAM_GRID = document.getElementById('team-grid');
+      
+      // ✅ Use your published sheet URL (converted to JSON feed)
+      const SHEET_URL = 'https://docs.google.com/spreadsheets/d/1vKEZXQOqVHFGFCgFnBvEG067zpTDkrt-_Wt1ytrBmcg/gviz/tq?tqx=out:json';
+  
+      TEAM_GRID.innerHTML = '<div class="loading">Loading team members...</div>';
+  
+      document.addEventListener('error', function(event) {
+        if (event.target.tagName === 'IMG' && event.target.closest('.team-member')) {
+          handleImageError(event.target);
+        }
+      }, true);
+  
+      function createTeamMember(name, role, imageUrl) {
+        if (!name) return null;
+        const div = document.createElement('div');
+        div.className = 'team-member';
+        div.innerHTML = `
+          <div class="member-photo">
+            <img src="${imageUrl || 'https://via.placeholder.com/180x180?text=No+Image'}" 
+                 alt="${name}" loading="lazy">
+          </div>
+          <h3>${name}</h3>
+          <p class="role">${role || 'Team Member'}</p>
+        `;
+        const img = div.querySelector('img');
+        if (img) img.onerror = function() { handleImageError(this); };
+        return div;
+      }
+  
+      fetch(SHEET_URL)
+        .then(response => {
+          if (!response.ok) throw new Error(`HTTP error! ${response.status}`);
+          return response.text();
+        })
+        .then(text => {
+          const json = JSON.parse(text.substring(47).slice(0, -2));
+          TEAM_GRID.innerHTML = '';
+  
+          if (!json.table?.rows?.length) {
+            TEAM_GRID.innerHTML = '<div>No team members found.</div>';
+            return;
+          }
+  
+          json.table.rows.forEach(row => {
+            const name = row.c?.[1]?.v;  // Column B (name)
+            const photoLink = row.c?.[2]?.v;  // Column C (photo)
+            const role = row.c?.[6]?.v;  // Column G (role)
+            let imageUrl = '';
+  
+            if (photoLink) {
+              if (photoLink.includes('id=')) {
+                console.log(photoLink);
+                const fileId = photoLink.split('id=')[1].split('&')[0];
+                imageUrl = `https://drive.google.com/uc?export=view&id=${fileId}`;
+              } else if (photoLink.includes('/d/')) {
+                const fileId = photoLink.split('/d/')[1].split('/')[0];
+                imageUrl = `https://drive.google.com/uc?export=view&id=${fileId}`;
+              } else {
+                const match = photoLink.match(/[\w-]{25,}/);
+                if (match) imageUrl = `https://drive.google.com/uc?export=view&id=${match[0]}`;
+                else imageUrl = photoLink;
+              }
+            }
+  
+            const card = createTeamMember(name, role, imageUrl);
+            if (card) TEAM_GRID.appendChild(card);
+          });
+        })
+        .catch(err => {
+          console.error('Error fetching sheet:', err);
+          TEAM_GRID.innerHTML = '<div>Failed to load team members.</div>';
+        });
+    });
+  </script>  
+  
 </body>
 </html>
